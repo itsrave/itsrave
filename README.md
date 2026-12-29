@@ -28,10 +28,6 @@ After hours I make music as **[long w](https://longw.co)**. The Ableton Push 3 S
 
 The three Push projects install from the catalog in **[Push Hack](https://github.com/federico-pepe/ableton-push-hack)**, Federico Pepe's open source framework. I contribute there too, and wrote the first version of that on-device catalog.
 
-## How I like to build
-
-Infrastructure goes in code. The image that passed staging is the one that ships to production, with no rebuild in between. On the Push, every hack can be removed from the same catalog you installed it from.
-
 ---
 
 **Listen:** [SoundCloud](https://soundcloud.com/longw) · [Bandcamp](https://longw.bandcamp.com) · [YouTube](https://www.youtube.com/@longwwastaken)
